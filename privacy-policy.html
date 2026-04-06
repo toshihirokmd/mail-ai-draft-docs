@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>さくらの森 メールAI下書き - プライバシーポリシー</title>
+  <style>
+    body { max-width: 720px; margin: 40px auto; padding: 0 20px; font-family: 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.8; color: #333; }
+    h1 { color: #480a06; border-bottom: 2px solid #480a06; padding-bottom: 8px; }
+    h2 { color: #480a06; margin-top: 32px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+    th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+    th { background: #f8f9fa; }
+    .updated { color: #888; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>プライバシーポリシー</h1>
+  <p><strong>さくらの森 メールAI下書き</strong> Chrome拡張機能</p>
+  <p class="updated">最終更新日: 2026年3月25日</p>
+
+  <h2>1. 本拡張機能の概要</h2>
+  <p>本拡張機能は、さくらの森株式会社の社内CRMシステム（sakura-forest.com）上でのみ動作し、カスタマーサポート業務におけるメール返信の下書きをAI（Google Gemini API）で生成する組織内ツールです。</p>
+
+  <h2>2. 対象ユーザー</h2>
+  <p>本拡張機能は、さくらの森株式会社の従業員（組織内ユーザー）のみを対象としています。Chrome Web StoreのPrivate配布により、組織外のユーザーはインストールできません。</p>
+
+  <h2>3. 収集するデータ</h2>
+  <table>
+    <tr><th>データの種類</th><th>目的</th><th>保存先</th><th>個人情報の扱い</th></tr>
+    <tr>
+      <td>AI生成テキストと送信テキストの差分</td>
+      <td>AI下書きの品質改善</td>
+      <td>ローカル（IndexedDB）<br>+ 組織内Google Sheets</td>
+      <td>顧客IDはハッシュ化、住所・電話番号・メールアドレスは自動マスク処理</td>
+    </tr>
+    <tr>
+      <td>メール問い合わせカテゴリ</td>
+      <td>カテゴリ別の品質分析</td>
+      <td>同上</td>
+      <td>個人情報を含まない</td>
+    </tr>
+    <tr>
+      <td>編集メトリクス（変更率等）</td>
+      <td>AI精度の定量評価</td>
+      <td>同上</td>
+      <td>個人情報を含まない</td>
+    </tr>
+    <tr>
+      <td>対応スタッフ名</td>
+      <td>スタッフ別の利用状況把握</td>
+      <td>同上</td>
+      <td>組織内従業員名のみ</td>
+    </tr>
+  </table>
+
+  <h2>4. データの送信先</h2>
+  <ul>
+    <li><strong>Google Gemini API</strong>: メール本文をAI下書き生成のために送信します。Google のAPIサービスポリシーに準拠します。</li>
+    <li><strong>組織内Google Sheets</strong>（GAS Web App経由）: 個人情報をマスク処理した後のフィードバックデータを、品質改善目的で組織が管理するスプレッドシートに送信します。</li>
+  </ul>
+  <p><strong>第三者へのデータ提供・販売は一切行いません。</strong></p>
+
+  <h2>5. データの保護</h2>
+  <ul>
+    <li>ローカルデータは90日後に自動削除されます</li>
+    <li>顧客の個人情報（住所・電話番号・メール・顧客ID）は、外部送信前に自動でマスク・ハッシュ化されます</li>
+    <li>APIキー等の設定情報はChromeのセキュアストレージ（chrome.storage）に保存されます</li>
+    <li>本拡張機能は sakura-forest.com ドメインでのみ動作します</li>
+  </ul>
+
+  <h2>6. ユーザーの権利</h2>
+  <ul>
+    <li>ブラウザの開発者ツール（DevTools > Application > IndexedDB）からローカルデータを確認・削除できます</li>
+    <li>拡張機能をアンインストールすることで、すべてのローカルデータが削除されます</li>
+    <li>フィードバック送信先URLを未設定にすることで、外部送信を停止できます</li>
+  </ul>
+
+  <h2>7. 動作範囲</h2>
+  <p>本拡張機能は <code>https://sakura-forest.com/*</code> でのみ動作します。他のウェブサイトではコンテンツスクリプトは読み込まれず、データの収集や送信は行われません。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p>本ポリシーに関するお問い合わせは、さくらの森株式会社 情報システム部門までご連絡ください。</p>
+
+  <hr style="margin-top:40px;">
+  <p style="color:#888;font-size:12px;">さくらの森株式会社 / sakura-forest.com</p>
+</body>
+</html>
